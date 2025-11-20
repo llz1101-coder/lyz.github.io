@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>赛博消消乐 | CYBER MATCH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>⚡ CYBER MATCH ⚡</h1>
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">❤️ HP：</span>
+                    <span class="value" id="hp">5/5</span>
+                </div>
+                <button id="helpBtn" class="help-btn" title="游戏说明">❓</button>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <div id="monsterArea" class="monster-area"></div>
+            <div id="grid" class="grid"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="endGameBtn" class="btn btn-danger">⚠️ TERMINATE</button>
+            <button id="statsBtn" class="btn btn-info">📊 STATUS</button>
+            <button id="shopBtn" class="btn btn-shop">💎 UPGRADE</button>
+        </div>
+    </div>
+    
+    <script type="module" src="game.js"></script>
+</body>
+</html>
